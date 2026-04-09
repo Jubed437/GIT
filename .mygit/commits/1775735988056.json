@@ -1,0 +1,18 @@
+{
+  "id": "1775735988056",
+  "message": "Commit2",
+  "author": "User",
+  "timestamp": "2026-04-09T11:59:48.056Z",
+  "stagedFiles": [
+    {
+      "filePath": "src/commands/status.ts",
+      "hash": "6060b7ea4c4953cc1d4289c611b4aaed45970bcfff493dc56cc2ff778ca15c86",
+      "stagedAt": "2026-04-09T11:59:40.447Z"
+    },
+    {
+      "filePath": "src/index.ts",
+      "hash": "eae8a88764b4f1a889534800c0f2e0fa1d7036b084ac24e47ee7cf48de9f685a",
+      "stagedAt": "2026-04-09T11:59:24.604Z"
+    }
+  ]
+}
